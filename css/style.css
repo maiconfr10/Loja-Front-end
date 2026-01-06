@@ -1,0 +1,87 @@
+/* Configurações Gerais */
+* {
+    font-family: 'Segoe UI', Arial, Helvetica, sans-serif;
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Título da Loja */
+h1 {
+    border: #ff0020 dashed 3px;
+    margin: 30px 0;
+    padding: 30px;
+    text-align: center;
+    background-color: #fff;
+    border-radius: 8px;
+    color: #333;
+}
+
+/* Estilização da Tabela */
+.table {
+    vertical-align: middle;
+    background-color: white;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+}
+
+.table thead {
+    background-color: #f8f9fa;
+}
+
+/* Detalhes do Produto (Código e Cor) */
+.produto-item {
+    color: darkred;
+    font-weight: bold;
+}
+
+/* Botões de + e - (Badges) */
+.badge {
+    cursor: pointer;
+    padding: 8px 10px;
+    transition: transform 0.2s, background-color 0.2s;
+    user-select: none;
+}
+
+.badge:hover {
+    transform: scale(1.15);
+}
+
+/* Rodapé com fundo preto */
+footer {
+    background-color: black;
+    color: aliceblue;
+    padding: 25px;
+    border-radius: 8px;
+    margin-top: 30px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.3);
+}
+
+/* DESTAQUE DO SUBTOTAL  */
+footer h4 {
+    margin-bottom: 0;
+    font-weight: 300; /* Texto "Subtotal" mais fino */
+}
+
+footer h4 span {
+    color: #00ff88; /* Verde neon vibrante para destacar no preto */
+    font-size: 1.8rem; /* Tamanho maior para o valor */
+    font-weight: 800; /* Deixa o número bem grosso */
+    margin-left: 10px;
+    text-shadow: 0 0 8px rgba(0, 255, 136, 0.4); /* Efeito de brilho */
+}
+
+/* Ícone do Carrinho no Rodapé */
+footer i {
+    color: #ffc107; /* Amarelo para o ícone do carrinho */
+    margin-right: 10px;
+}
+
+/* Efeito nas imagens */
+table img {
+    border-radius: 4px;
+    transition: 0.3s;
+}
+
+table img:hover {
+    transform: scale(1.05);
+}
